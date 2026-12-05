@@ -6,7 +6,7 @@ app = Flask(__name__)
 def index():
     return jsonify({
         "Nombre": "Erick Eduardo Garrido Vásquez",
-        "Cancion Favorita": "Feel Good Inc. - Gorillaz",
+        "Cancion Favorita": "Feel Good Inc. - Gorillaz"
     })
 
 if __name__ == '__main__':
